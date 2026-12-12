@@ -1,0 +1,5 @@
+
+.brand-logo{width:62px;height:62px;border-radius:50%;object-fit:cover;border:2px solid #e9b23d}
+.menu-card .menu-photo{aspect-ratio:4/3;overflow:hidden}.menu-card .menu-photo img{width:100%;height:100%;object-fit:cover}
+.filters select,.filters input{min-height:48px}.no-results{padding:30px;text-align:center}
+@media(max-width:900px){.address-section{grid-template-columns:1fr}}

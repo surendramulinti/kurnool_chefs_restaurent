@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block content %}<section class="page-hero"><h1>Pickup Pre-order</h1><p>Submit your request. The restaurant must confirm acceptance and availability.</p></section><section class="section narrow"><h2>Your cart</h2><div id="checkout-cart">Loading cart…</div><form method="post" class="form-card">{% csrf_token %}<input type="hidden" name="cart_json" id="cart-json">{{ form.as_p }}<button class="btn" type="submit">Submit Pickup Request</button></form></section>{% endblock %}{% block scripts %}<script>
+try {
+ const cart=JSON.parse(sessionStorage.getItem('kcd_cart')||'[]');
+ document.getElementById('cart-json').value=JSON.stringify(cart);
+ const target=document.getElementById('checkout-cart');
+ if(!cart.length){target.textContent='Your cart is empty. Return to the menu to add dishes.';}
+ else {
+  const escapeHtml=(v)=>String(v).replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));
+  target.innerHTML=cart.map(x=>`<p>${escapeHtml(x.name)} × ${Number(x.qty)||0} — ₹${((Number(x.price)||0)*(Number(x.qty)||0)).toFixed(2)}</p>`).join('')+
+   `<strong>Total: ₹${cart.reduce((s,x)=>s+(Number(x.price)||0)*(Number(x.qty)||0),0).toFixed(2)}</strong>`;
+ }
+} catch(e) { document.getElementById('checkout-cart').textContent='Could not read your cart. Please return to the menu.'; }
+</script>{% endblock %}

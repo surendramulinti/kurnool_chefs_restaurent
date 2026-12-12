@@ -1,0 +1,21 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Kurnool Chefs Family Restaurant | Biryani & Andhra Food in Kurnool{% endblock %}</title>
+<meta name="description" content="Visit Kurnool Chefs Family Restaurant in Kurnool for biryani, Rayalaseema specialties, chicken, mutton, seafood and family dining. Explore our menu.">
+<meta property="og:title" content="Kurnool Chefs Family Restaurant"><meta property="og:description" content="Authentic flavours. Unforgettable moments.">
+<link rel="stylesheet" href="{% static 'restaurant/style.css' %}">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="{% url 'restaurant:home' %}"><img class="brand-logo" src="{% static 'restaurant/images/kcd-emblem.png' %}" alt="Kurnool Chefs Family Restaurant logo"><span>KURNOOL CHEFS<small>FAMILY RESTAURANT</small></span></a>
+<button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('show')">☰</button>
+<nav class="nav-links"><a href="{% url 'restaurant:home' %}">Home</a><a href="{% url 'restaurant:menu' %}">Menu</a><a href="{% url 'restaurant:loyalty' %}">Loyalty</a><a href="{% url 'restaurant:feedback' %}">Feedback</a><a href="{% url 'restaurant:contact' %}">Contact</a><a href="{% url 'restaurant:cart' %}" class="nav-cart">Cart <span id="header-cart-count">0</span></a><a class="nav-order" href="{% url 'restaurant:menu' %}">Order Now</a></nav></header>
+{% if messages %}<div class="messages">{% for message in messages %}<div class="message">{{ message }}</div>{% endfor %}</div>{% endif %}
+<main>{% block content %}{% endblock %}</main>
+<footer><div><strong>Kurnool Chefs Family Restaurant</strong><p>Family dining · Kurnool, Andhra Pradesh</p></div><div><a href="{% url 'restaurant:menu' %}">Menu</a> · <a href="{% url 'restaurant:about' %}">About</a> · <a href="{% url 'restaurant:contact' %}">Contact</a> · <a href="/admin/">Admin</a></div><small>Menu prices and business details should be verified with the restaurant before publishing.</small></footer>
+<a class="whatsapp-float" href="https://wa.me/918367284637?text=Hello%20Kurnool%20Chefs%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener">WhatsApp</a>
+<script src="{% static 'restaurant/site.js' %}"></script>
+{% block scripts %}{% endblock %}
+</body></html>

@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="page-hero"><h1>Share Your Feedback</h1><p>Your feedback is sent privately to the restaurant team.</p></section><section class="section narrow"><form method="post" enctype="multipart/form-data" class="form-card">{% csrf_token %}{{ form.as_p }}<button class="btn">Submit Feedback</button></form></section>{% endblock %}

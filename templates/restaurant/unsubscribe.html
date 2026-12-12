@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<section class="section narrow"><h1>Unsubscribe from updates</h1><form method="post" class="form-card">{% csrf_token %}<label>Registered mobile number</label><input name="mobile" maxlength="10" required><button class="btn">Unsubscribe</button></form></section>{% endblock %}

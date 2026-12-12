@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments and local secrets
+venv/
+.venv/
+.env
+
+# Generated static output (rebuild with collectstatic)
+staticfiles/
+
+# Test / tooling
+.coverage
+.pytest_cache/
+.DS_Store

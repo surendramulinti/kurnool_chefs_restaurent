@@ -71,3 +71,215 @@
 @media (max-width: 640px) {
     .slider-card .slider-photo { height: 190px; }
 }
+
+
+
+
+/* ==========================================
+   PREMIUM CHECKOUT PAGE
+   KURNOOL CHEFS FAMILY RESTAURANT
+========================================== */
+
+.checkout-page {
+    max-width: 760px;
+    margin: 45px auto 80px;
+    padding: 0 20px;
+}
+
+.checkout-page .form-card {
+    background: #fffdf9;
+    border: 1px solid #eee2d5;
+    border-radius: 22px;
+    padding: 38px;
+    box-shadow: 0 12px 40px rgba(50, 23, 15, 0.09);
+}
+
+.checkout-page h2 {
+    color: #32170f;
+    font-size: 25px;
+    margin: 28px 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eee3d8;
+}
+
+.checkout-page h2:first-child {
+    margin-top: 0;
+}
+
+.checkout-page .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 21px;
+}
+
+.checkout-page .form-group label {
+    color: #32170f;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.checkout-page input,
+.checkout-page select,
+.checkout-page textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 15px;
+    border: 1px solid #e4d6c8;
+    border-radius: 10px;
+    background: #fff;
+    color: #32170f;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color .25s, box-shadow .25s;
+}
+
+.checkout-page input:focus,
+.checkout-page select:focus,
+.checkout-page textarea:focus {
+    border-color: #b93619;
+    box-shadow: 0 0 0 3px rgba(185, 54, 25, .10);
+}
+
+.checkout-page textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.checkout-page select {
+    cursor: pointer;
+}
+
+.checkout-page #delivery-fields,
+.checkout-page #pickup-fields {
+    background: #fff8ef;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #f0dfcd;
+    margin: 20px 0;
+}
+
+.checkout-page #delivery-fields h2,
+.checkout-page #pickup-fields h2 {
+    margin-top: 0;
+}
+
+.checkout-page #pickup-fields p {
+    color: #76645a;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.checkout-page #checkout-cart {
+    background: #fff8ef;
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid #f0dfcd;
+    margin: 18px 0 25px;
+}
+
+.checkout-page .cart-lines {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.checkout-page .cart-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid #eadfd3;
+}
+
+.checkout-page .cart-line div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.checkout-page .cart-line strong {
+    color: #32170f;
+    font-size: 14px;
+}
+
+.checkout-page .cart-line small {
+    color: #88776c;
+    font-size: 12px;
+}
+
+.checkout-page .cart-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+    font-size: 17px;
+}
+
+.checkout-page .cart-total strong {
+    color: #b93619;
+    font-size: 21px;
+}
+
+.checkout-page #whatsapp-submit {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 16px 20px;
+    background: #b93619;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .25s, transform .25s;
+}
+
+.checkout-page #whatsapp-submit:hover {
+    background: #922b16;
+    transform: translateY(-2px);
+}
+
+.checkout-page #whatsapp-submit:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.checkout-page .cart-disclaimer {
+    color: #88776c;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.checkout-page .empty-cart {
+    text-align: center;
+    padding: 25px 10px;
+}
+
+@media (max-width: 600px) {
+    .checkout-page {
+        margin: 25px auto 50px;
+        padding: 0 14px;
+    }
+
+    .checkout-page .form-card {
+        padding: 22px 17px;
+        border-radius: 16px;
+    }
+
+    .checkout-page h2 {
+        font-size: 21px;
+    }
+
+    .checkout-page .cart-line {
+        flex-wrap: wrap;
+    }
+
+    .checkout-page #whatsapp-submit {
+        padding: 15px 10px;
+    }
+}
